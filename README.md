@@ -1,6 +1,6 @@
 # ⚡ High-Throughput Flash Sale System
 
-A robust, scalable backend + frontend demonstration of how to handle **massive concurrent purchase requests** for a limited-inventory flash sale — without overselling.
+A robust, scalable backend + frontend demonstration of how to handle **massive concurrent purchase requests** for a limited-inventory flash sale without overselling.
 
 ---
 
